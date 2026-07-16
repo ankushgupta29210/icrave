@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IcRave Bakery</title>
+    <meta
+      name="description"
+      content="IcRave Bakery — colourful cakes, joyful pastries, and dreamy desserts made to be remembered."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand-wrap">
+          <div class="brand-badge">
+            <img src="logo.png" alt="IcRave logo" />
+          </div>
+          <div>
+            <p class="eyebrow">Sweet Studio</p>
+            <h1 class="brand-name">IcRave</h1>
+          </div>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          ☰
+        </button>
+
+        <div class="mobile-drawer-backdrop"></div>
+
+        <nav class="nav-links" id="mobileNav">
+          <div class="drawer-head">
+            <span>IcRave Menu</span>
+            <button class="drawer-close" type="button" aria-label="Close menu">✕</button>
+          </div>
+          <a href="#menu">Signature</a>
+          <a href="#story">Our Story</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Order</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Baked with sparkle</p>
+            <h2>Designed to look impossible. Made to be devoured.</h2>
+            <p class="hero-text">
+              IcRave crafts show-stopping cakes, playful pastries, and unforgettable dessert moments for birthdays, gatherings, and everyday indulgence.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#menu">Explore Signature Cakes</a>
+              <a class="btn btn-ghost" href="#contact">Request a Custom Order</a>
+            </div>
+            <div class="mini-stats">
+              <div>
+                <strong>250+</strong>
+                <span>celebrations styled</span>
+              </div>
+              <div>
+                <strong>4.9★</strong>
+                <span>sweet customer love</span>
+              </div>
+              <div>
+                <strong>24h</strong>
+                <span>for special requests</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="floating-card card-a">🍓</div>
+            <div class="floating-card card-b">🧁</div>
+            <div class="floating-card card-c">🎂</div>
+            <div class="cake-showcase">
+              <div class="cake-top"></div>
+              <div class="cake-layer layer-1"></div>
+              <div class="cake-layer layer-2"></div>
+              <div class="cake-layer layer-3"></div>
+              <div class="cake-plate"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section intro-strip reveal">
+          <div>
+            <p class="eyebrow">Why people adore us</p>
+            <h3>Colourful cakes, playful details, and a story worth sharing.</h3>
+          </div>
+          <div class="pill-row">
+            <span>Instagram-worthy</span>
+            <span>Custom birthday treats</span>
+            <span>Fresh daily bakes</span>
+          </div>
+        </section>
+
+        <section class="section promise-grid">
+          <article class="promise-card reveal">
+            <span>01</span>
+            <h4>Artisan finishing</h4>
+            <p>Every cake is hand-finished with bright details, soft textures, and festive charm.</p>
+          </article>
+          <article class="promise-card reveal">
+            <span>02</span>
+            <h4>Luxury delivery vibe</h4>
+            <p>From the first glance to the final bite, the entire experience feels polished and memorable.</p>
+          </article>
+          <article class="promise-card reveal">
+            <span>03</span>
+            <h4>Made for moments</h4>
+            <p>Birthdays, heartfelt surprises, and beautifully shared dessert memories are our signature.</p>
+          </article>
+        </section>
+
+        <section id="menu" class="section cards-section">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Signature menu</p>
+            <h3>Choose your sweet favourite</h3>
+          </div>
+
+          <div class="menu-grid">
+            <article class="menu-card reveal">
+              <div class="menu-icon">🍓</div>
+              <h4>Berry Bloom</h4>
+              <p>Strawberry cream, soft vanilla sponge, and a cloud of whipped joy.</p>
+            </article>
+            <article class="menu-card reveal">
+              <div class="menu-icon">🍫</div>
+              <h4>Midnight Melt</h4>
+              <p>Rich chocolate ganache and silky caramel for deeply indulgent moments.</p>
+            </article>
+            <article class="menu-card reveal">
+              <div class="menu-icon">🍊</div>
+              <h4>Sunburst Sponge</h4>
+              <p>Orange zest, vanilla cream, and a tangy citrus sparkle in every bite.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="story" class="section story-grid">
+          <div class="story-copy reveal">
+            <p class="eyebrow">Our story</p>
+            <h3>Made to look stunning and taste even better.</h3>
+            <p>
+              We are a bakery brand built around celebration, colour, and the little details that make every order unforgettable.
+            </p>
+          </div>
+          <div class="story-tiles reveal">
+            <div class="tile">Freshly baked daily</div>
+            <div class="tile">Hand-finished design</div>
+            <div class="tile">Special occasion focus</div>
+            <div class="tile">Social-first presentation</div>
+          </div>
+        </section>
+
+        <section id="gallery" class="section gallery-section">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Gallery</p>
+            <h3>Treats that steal the spotlight</h3>
+          </div>
+          <div id="galleryGrid" class="gallery-grid"></div>
+        </section>
+
+        <section class="section testimonial reveal">
+          <p class="eyebrow">Customer love</p>
+          <blockquote>
+            “The colours, the texture, the finish — it felt like art that you could eat.”
+          </blockquote>
+          <span>— Happy client</span>
+        </section>
+
+        <section id="contact" class="section contact-banner reveal">
+          <div class="contact-copy">
+            <p class="eyebrow">Let’s create your next showpiece</p>
+            <h3>Order a bakery experience that feels unforgettable.</h3>
+
+            <div class="contact-details">
+              <a
+                class="detail-card"
+                href="https://www.bing.com/maps/default.aspx?v=2&pc=FACEBK&mid=8100&where1=Halesworth%20Road%20%20%2C%20London%2C%20United%20Kingdom%2C%20SE137TJ&FORM=FBKPL1&mkt=en-GB"
+                target="_blank"
+                rel="noreferrer"
+              >
+                📍 Halesworth Road, London, United Kingdom, SE13 7TJ
+              </a>
+              <a class="detail-card" href="tel:+447450244458">📞 +44 7450 244458</a>
+              <a class="detail-card" href="mailto:bindu_aiub@rocketmail.com">✉️ bindu_aiub@rocketmail.com</a>
+              <a class="detail-card" href="https://wa.me/447450244458" target="_blank" rel="noreferrer">💬 WhatsApp IcRave</a>
+            </div>
+          </div>
+
+          <div class="contact-links">
+            <a class="social-pill" href="https://www.tiktok.com/@icrave2.29?fbclid=IwY2xjawTFLepleHRuA2FlbQIxMABicmlkETEwYkNvaHdnb3JRVnozaG13c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHjGVznZ68sV7ycONyCPuJftP6F7Wb70jJK8SbRSqRLfWCRAosIO5HI5b_3S5_aem_2Apir2ERbpOUbyAXUW4ViA" target="_blank" rel="noreferrer">TikTok</a>
+            <a class="social-pill" href="https://www.instagram.com/icrave_29?igsh=OWlwdmdlMnNrZnFh&utm_source=qr&fbclid=IwY2xjawTFLZBleHRuA2FlbQIxMABicmlkETEwYkNvaHdnb3JRVnozaG13c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHqilQ3K3MBqPhhWZB93RRn5QXUZg7nLFnDKphZ0aSw1SX75GbxwQvDY_Q8kr_aem_WzPfeE4yG2c1yT16y0x5Ig" target="_blank" rel="noreferrer">Instagram</a>
+            <a class="social-pill" href="https://l.instagram.com/?u=https%3A%2F%2Fwww.facebook.com%2Fshare%2F17azTVsnUQ%2F%3Fmibextid%3DwwXIfr%26utm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio&e=AUAlnxd9hIRCz_UYxDquFiZGT6zaqe6PzdpsQKWKZDzKWpyknrWlD5mKw877mpPxYlKuoBBEKJooOk7kzpMuqzXap4bpaqFtzcPIxddhpc4G4GRVmgZBF5sjjZRMWvyIrlXIBNE" target="_blank" rel="noreferrer">Facebook</a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="mobile-order-bar">
+      <a href="tel:+447450244458">Call</a>
+      <a href="https://wa.me/447450244458" target="_blank" rel="noreferrer">WhatsApp</a>
+      <a href="https://www.instagram.com/icrave_29?igsh=OWlwdmdlMnNrZnFh&utm_source=qr&fbclid=IwY2xjawTFLZBleHRuA2FlbQIxMABicmlkETEwYkNvaHdnb3JRVnozaG13c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHqilQ3K3MBqPhhWZB93RRn5QXUZg7nLFnDKphZ0aSw1SX75GbxwQvDY_Q8kr_aem_WzPfeE4yG2c1yT16y0x5Ig" target="_blank" rel="noreferrer">Instagram</a>
+    </div>
+
+    <a class="floating-order-btn" href="#contact">Order now</a>
+
+    <script src="script.js"></script>
+    <script src="site-script.js"></script>
+  </body>
+</html>

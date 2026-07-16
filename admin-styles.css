@@ -1,0 +1,261 @@
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  background: linear-gradient(135deg, #fff7f9, #fff8ef);
+  color: #2b1b27;
+}
+
+.admin-shell {
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.admin-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.admin-topbar h1,
+.admin-panel-header h2,
+.admin-panel-header h3 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+}
+
+.admin-layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 18px;
+}
+
+.admin-panel {
+  background: rgba(255,255,255,0.85);
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 18px 50px rgba(180, 92, 126, 0.12);
+}
+
+.admin-panel.wide {
+  min-width: 0;
+}
+
+.category-form,
+.product-form {
+  display: grid;
+  gap: 12px;
+}
+
+.product-form {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.product-form label {
+  display: grid;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.product-form input,
+.product-form textarea,
+.product-form select,
+.category-form input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 95, 162, 0.24);
+  background: #fff;
+  font: inherit;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.category-list,
+.product-list {
+  display: grid;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.category-item,
+.product-card {
+  background: linear-gradient(180deg, #fff5f9, #fffefc);
+  border-radius: 18px;
+  padding: 14px;
+  border: 1px solid rgba(255, 95, 162, 0.18);
+}
+
+.category-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.product-card {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 14px;
+}
+
+.product-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.product-card h4 {
+  margin: 0 0 6px;
+}
+
+.product-meta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+
+.meta-pill {
+  padding: 6px 10px;
+  background: #fff4f7;
+  border-radius: 999px;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.product-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.secondary-header {
+  margin-top: 18px;
+}
+
+.admin-hidden {
+  display: none !important;
+}
+
+.admin-login-card {
+  max-width: 480px;
+  margin: 0 auto 18px;
+  padding: 22px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 18px 50px rgba(180, 92, 126, 0.12);
+}
+
+.admin-login-card h2 {
+  margin: 0 0 6px;
+  font-family: "Playfair Display", serif;
+}
+
+.admin-login-card p {
+  margin: 0 0 14px;
+  color: #6c5564;
+}
+
+.admin-login-form {
+  display: grid;
+  gap: 12px;
+}
+
+.admin-login-form label {
+  display: grid;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.admin-login-form input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 95, 162, 0.24);
+  background: #fff;
+  font: inherit;
+}
+
+.login-status {
+  min-height: 20px;
+  margin-top: 12px;
+  font-weight: 700;
+  color: #c23b72;
+}
+
+@media (max-width: 930px) {
+  .admin-layout,
+  .product-form {
+    grid-template-columns: 1fr;
+  }
+
+  .product-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .admin-shell {
+    padding: 14px;
+  }
+
+  .admin-topbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-panel {
+    padding: 16px;
+  }
+
+  .mobile-admin-quick-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+
+  .mobile-admin-quick-actions a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    padding: 11px 10px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ff5fa2, #ff9f81);
+    color: #fff;
+    font-weight: 800;
+  }
+
+  .category-form {
+    grid-template-columns: 1fr;
+  }
+
+  .product-form {
+    grid-template-columns: 1fr;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .category-item {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .product-card {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IcRave Admin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="admin-styles.css" />
+  </head>
+  <body>
+    <div class="admin-shell">
+      <header class="admin-topbar">
+        <div>
+          <p class="eyebrow">Bakery Control</p>
+          <h1>IcRave Admin</h1>
+        </div>
+        <div class="topbar-actions">
+          <a class="btn btn-ghost" href="index.html">Back to site</a>
+          <button type="button" id="logoutAdminBtn" class="btn btn-ghost admin-hidden">Logout</button>
+        </div>
+      </header>
+
+      <section id="adminLoginCard" class="admin-login-card">
+        <h2>Owner access</h2>
+        <p>Only the bakery owner can open this dashboard.</p>
+        <form id="adminLoginForm" class="admin-login-form">
+          <label>
+            Owner ID
+            <input id="ownerId" type="text" placeholder="Enter owner ID" required />
+          </label>
+          <label>
+            Password
+            <input id="ownerPassword" type="password" placeholder="Enter password" required />
+          </label>
+          <button type="submit" class="btn btn-primary">Enter dashboard</button>
+        </form>
+        <p id="loginStatus" class="login-status"></p>
+      </section>
+
+      <div id="adminDashboard" class="admin-dashboard admin-hidden">
+        <div class="mobile-admin-quick-actions">
+          <a href="#productForm">Add cake</a>
+          <a href="#categoryList">Categories</a>
+          <a href="index.html">View site</a>
+        </div>
+
+        <main class="admin-layout">
+          <section class="admin-panel">
+            <div class="admin-panel-header">
+              <h2>Categories</h2>
+            </div>
+            <div class="category-form">
+              <input id="newCategoryInput" type="text" placeholder="New category name" />
+              <button id="addCategoryBtn" class="btn btn-primary">Add category</button>
+            </div>
+            <ul id="categoryList" class="category-list"></ul>
+          </section>
+
+          <section class="admin-panel wide">
+            <div class="admin-panel-header">
+              <h2>Upload Cake</h2>
+            </div>
+
+            <form id="productForm" class="product-form">
+              <input id="productId" type="hidden" />
+
+              <label>
+                Cake title
+                <input id="productTitle" type="text" required />
+              </label>
+
+              <label>
+                Category
+                <select id="productCategory" required></select>
+              </label>
+
+              <label>
+                Price
+                <input id="productPrice" type="text" placeholder="£45" required />
+              </label>
+
+              <label>
+                Flavour
+                <input id="productFlavor" type="text" placeholder="Strawberry & vanilla" required />
+              </label>
+
+              <label>
+                Occasion
+                <input id="productOccasion" type="text" placeholder="Birthday / Celebration" required />
+              </label>
+
+              <label class="full-width">
+                Description
+                <textarea id="productDescription" rows="4" required></textarea>
+              </label>
+
+              <label class="full-width">
+                Upload image
+                <input id="productImageFile" type="file" accept="image/*" />
+              </label>
+
+              <div class="form-actions full-width">
+                <button type="submit" class="btn btn-primary">Save cake</button>
+                <button type="button" id="resetFormBtn" class="btn btn-ghost">Reset</button>
+              </div>
+            </form>
+
+            <div class="admin-panel-header secondary-header">
+              <h3>Saved cakes</h3>
+            </div>
+            <div id="productList" class="product-list"></div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="admin-script.js"></script>
+  </body>
+</html>
